@@ -260,3 +260,4 @@ O projeto está na etapa de preparação para uma possível distribuição.
 ---
 
 O LastPage é um projeto independente e não possui vínculo com o Google ou com a equipe do Chrome.
+Este projeto foi feito e produzido por Inteligência Artificial com de acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD) do Brasil.
