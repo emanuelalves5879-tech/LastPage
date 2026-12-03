@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+    <title>LastPage</title><link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup-page">
+    <main class="popup" aria-labelledby="app-title">
+      <header class="topbar">
+        <a class="brand" href="dashboard.html" target="_blank" data-open-dashboard aria-label="LastPage — abrir painel">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path class="bookmark" d="M8 5.5h16v21l-8-5.2-8 5.2z"/><path class="check" d="m12 15.5 2.7 2.7 5.6-6"/></svg></span>
+          <span class="brand-copy"><span class="brand-name" id="app-title">LastPage</span><span class="tagline">Your browsing, right where you left it.</span></span>
+        </a>
+        <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg></button>
+      </header>
+      <section class="welcome-card"><span class="eyebrow">SEUS SITES</span><h1>Escolha onde salvar seu progresso</h1><p>Cadastre e autorize os sites que você quer acompanhar. Apenas as regras salvas serão registradas.</p><div class="status-line"><span class="status-dot" aria-hidden="true"></span><span>Os dados dos sites ficam neste dispositivo</span></div></section>
+      <div id="popup-message" class="inline-message" role="status" aria-live="polite" hidden></div>
+      <button class="button button-primary full-button" id="add-current-page" type="button"><span aria-hidden="true">＋</span> Adicionar página atual</button>
+      <section class="recent-section" aria-labelledby="registered-title"><div class="section-heading"><h2 id="registered-title">Sites cadastrados</h2><span class="count-badge" id="site-count">0</span></div><div class="empty-state compact-empty" id="popup-empty"><span class="empty-art" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><p class="empty-title">Sua lista está vazia</p><p class="empty-copy">Use “Adicionar página atual” ou gerencie seus sites pelo painel.</p></div><ul class="popup-site-list" id="popup-site-list" aria-label="Sites cadastrados"></ul></section>
+      <section class="recent-section popup-records" aria-labelledby="popup-records-heading"><div class="section-heading"><h2 id="popup-records-heading">Últimas páginas</h2><span class="count-badge" id="popup-record-count">0</span></div><div class="empty-state compact-empty" id="popup-record-empty"><p class="empty-title">Ainda não há páginas registradas</p><p class="empty-copy">As páginas autorizadas aparecerão aqui.</p></div><ul class="popup-record-list" id="popup-record-list" aria-label="Últimas páginas registradas"></ul></section>
+      <a class="button button-secondary full-button" href="dashboard.html" target="_blank" data-open-dashboard>Gerenciar sites no painel <span aria-hidden="true">↗</span></a>
+      <footer class="privacy-note"><span class="privacy-dot" aria-hidden="true"></span>Somente URLs autorizadas são registradas; o conteúdo das páginas não é lido.</footer>
+    </main>
+    <script src="i18n.js"></script><script src="app.js"></script>
+  </body>
+</html>
