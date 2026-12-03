@@ -1,5 +1,6 @@
 <img width="32" height="32" alt="pasted_file_ztVEoa_image" src="https://github.com/user-attachments/assets/9da26a25-2ef6-481c-8178-4142f3d9d9a5" />
-# LastPage
+
+## LastPage
 
 **Capture, organize e recupere as páginas que você deseja guardar.**
 
